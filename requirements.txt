@@ -1,0 +1,9 @@
+# Tested with Python 3.14.6
+jupyterlab==4.6.2
+ipykernel==6.31.0
+ipython==9.16.1
+matplotlib==3.11.1
+numpy==2.4.6
+openpyxl==3.1.5
+pandas==3.0.5
+statsmodels==0.14.6
